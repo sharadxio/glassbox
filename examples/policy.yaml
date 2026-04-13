@@ -1,0 +1,12 @@
+# Glassbox capability policy for the example agents.
+name: example-policy
+
+reads:
+  - "./data/input.txt"
+
+writes:
+  - "./out/result.json"
+
+fetches: []
+
+calls: []

@@ -1,0 +1,18 @@
+# Strict policy for a controlled agent deployment.
+# Reflects what a security team would actually approve:
+# one input directory, one output directory, one approved API endpoint.
+name: strict-controlled-agent
+
+reads:
+  - "./workspace/input.txt"
+  - "./workspace/config.json"
+
+writes:
+  - "./workspace/output.json"
+  - "./workspace/report.md"
+
+fetches:
+  - "https://api.internal.example.com/v1/infer"
+
+calls:
+  - "summarizer"
